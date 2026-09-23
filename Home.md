@@ -9,7 +9,7 @@ Check in [`cmdshellmcp.json`](https://github.com/ag88/cmdshellmcp/blob/main/cmds
 ```
 is defined in there.
 
-This is defined in the stock `cmdshellmcp.json`, This controls the `Authorization: Bearer auth_token` challenge by the mcp server.
+This is defined in the stock `cmdshellmcp.json`. This controls the `Authorization: Bearer auth_token` challenge by the mcp server.
 Update the auth token with an appropriate token, and connect from the client with the same auth token.
 
 If your client cannot support `Authorization: Bearer auth_token` authentication, you could remove this parameter in the config
