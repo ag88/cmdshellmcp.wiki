@@ -2,7 +2,7 @@ Welcome to the cmdshellmcp wiki!
 
 ## missing `writeFile` , `applyPatch` tools
 
-Check in [`cmdshellmcp.json`](https://github.com/ag88/cmdshellmcp/blob/main/cmdshellmcp.json) in the current working directory if
+Check in [`cmdshellmcp.json`](https://github.com/ag88/cmdshellmcp/blob/main/cmdshellmcp.json) in your current working directory if
 ```
 "disableTools": ["writeFile", "applyPatch"],
 ```
