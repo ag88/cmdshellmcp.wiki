@@ -6,7 +6,7 @@ Welcome to the cmdshellmcp wiki!
 Check in [`cmdshellmcp.json`](https://github.com/ag88/cmdshellmcp/blob/main/cmdshellmcp.json) in your current working directory if
 ```
   "auth": "_my_secret_auth_token_"
-``
+```
 is defined in there.
 
 This is defined in the stock `cmdshellmcp.json`, This controls the `Authorization: Bearer auth_token` challenge by the mcp server.
