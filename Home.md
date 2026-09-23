@@ -8,4 +8,4 @@ Check in [`cmdshellmcp.json`](https://github.com/ag88/cmdshellmcp/blob/main/cmds
 ```
 is defined in there.
 
-This is defined in the stock `cmdshellmcp.json`, remove that so that "writeFile", "applyPatch" would be available as normal MCP functions published in the MCP server.
+This is defined in the stock `cmdshellmcp.json`, remove that param so that "writeFile", "applyPatch" would be available as normal MCP functions published in the MCP server.
