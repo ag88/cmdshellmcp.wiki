@@ -80,6 +80,7 @@ With [`cmdshellmcp`](https://github.com/ag88/cmdshellmcp), you can connect a loc
 - Install llama server https://llama.app, https://github.com/ggml-org/llama.cpp#quick-start
 - Download a local model e.g. https://huggingface.co/models?library=gguf&sort=trending
 - Run a local model with `llama-server`.
+
   ``llama serve -m my-model.gguf``
 - Open a browser and visit `http://localhost:9931`
 - Start `cmdshellmcp` in a Docker container as a sandbox.
