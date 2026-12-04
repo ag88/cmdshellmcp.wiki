@@ -38,6 +38,8 @@ This is more powerful than a chat-only assistant because the model is not limite
 - LibreChat website: https://www.librechat.ai/
 - LibreChat GitHub: https://github.com/LibreChat-AI/LibreChat
 - `cmdshellmcp` Docker setup: https://github.com/ag88/cmdshellmcp/blob/main/DOCKER.md
+- llama.cpp: https://llama.app, 
+- llama.cpp Github: https://github.com/ggml-org/llama.cpp
 - Ollama: https://ollama.com/
 - Ollama GitHub: https://github.com/ollama/ollama
 
@@ -69,7 +71,7 @@ This setup is especially appealing if you want a private, self-hosted AI assista
 
 [llama.cpp](https://github.com/ggml-org/llama.cpp) is a popular project for running local LLMs efficiently on CPU or GPU. It includes the `llama-server` tool, which exposes a model over HTTP so it can be used by local applications and agent systems.
 
-The `llama-server` page documents the built-in HTTP server and web UI: https://github.com/ggml-org/llama.cpp/tree/master/tools/server#llamacpp-http-server
+The `llama.cpp` ships with its built-in HTTP server and web UI: https://llama.app/
 
 With [`cmdshellmcp`](https://github.com/ag88/cmdshellmcp), you can connect a local model served by `llama-server` to a chat frontend or agent interface that supports MCP. This gives you a “coding agent” that runs entirely on your own machine, with the model reasoning locally and the shell environment handling the actual task execution.
 
