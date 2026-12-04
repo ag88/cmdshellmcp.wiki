@@ -73,7 +73,7 @@ This setup is especially appealing if you want a private, self-hosted AI assista
 
 The `llama.cpp` ships with its built-in HTTP server and web UI: https://llama.app/
 
-With [`cmdshellmcp`](https://github.com/ag88/cmdshellmcp), you can connect a local model served by `llama-server` to a chat frontend or agent interface that supports MCP. This gives you a “coding agent” that runs entirely on your own machine, with the model reasoning locally and the shell environment handling the actual task execution.
+With [`cmdshellmcp`](https://github.com/ag88/cmdshellmcp), you can connect a local model served by `llama-server` with its bundled chat frontend or agent interface that supports MCP. This gives you a “coding agent” that runs entirely on your own machine, with the model reasoning locally and the shell environment handling the actual task execution.
 
 ### Example workflow
 
@@ -90,7 +90,7 @@ With [`cmdshellmcp`](https://github.com/ag88/cmdshellmcp), you can connect a loc
 
 This approach is attractive when you want:
 
-- a lightweight Web UI that has MCP support, 
+- A lightweight Web UI that has MCP support and LLM server inference engine with the LLM, 
 - local-only inference, in practical terms, everything your chats etc stays on your PC,
 - offline or private operation,
 - and an agent workflow without depending on a remote hosted model.
